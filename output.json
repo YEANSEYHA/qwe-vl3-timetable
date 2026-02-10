@@ -1,0 +1,30 @@
+{
+  "semester": "Semester - 1",
+  "program": "BSc",
+  "schedule": [
+    {
+      "course_name": "Basic Computing (3 credits)",
+      "day": "Thursday",
+      "time_start": "",
+      "time_end": "",
+      "room": "",
+      "instructor": "Dr. A. Smith"
+    },
+    {
+      "course_name": "Advanced Computing (3 credits)",
+      "day": "Thursday",
+      "time_start": "",
+      "time_end": "",
+      "room": "",
+      "instructor": "Dr. A. Smith"
+    },
+    {
+      "course_name": "Project Management (3 credits)",
+      "day": "Friday",
+      "time_start": "",
+      "time_end": "",
+      "room": "",
+      "instructor": "Dr. A. Smith"
+    }
+  ]
+}
